@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thanks — Tao Solomon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700;900&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://api.fontshare.com/v2/css?f[]=neue-machina@300,400,500,600,700&display=swap" rel="stylesheet" />
+  <style>
+    :root { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #f5f5f5; }
+    .btn-primary {
+      background: #FF6233;
+      color: #fff;
+      border: none;
+      padding: 12px 28px;
+      font-family: 'Neue Machina', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      border-radius: 4px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1),
+                  box-shadow 0.2s ease,
+                  background 0.2s ease;
+      box-shadow: 0 2px 8px rgba(255,98,51,0.3), 0 1px 2px rgba(255,98,51,0.2);
+    }
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(255,98,51,0.4), 0 2px 6px rgba(255,98,51,0.25);
+      background: #ff7a50;
+    }
+  </style>
+</head>
+<body style="background:#f5f5f5; font-family:'Montserrat',sans-serif; color:#1B3C53; min-height:100vh; display:flex; flex-direction:column;">
+
+  <!-- Nav -->
+  <nav style="background:#1B3C53; border-bottom:1px solid rgba(255,255,255,0.07);">
+    <div style="max-width:1200px; margin:0 auto; padding:0 32px; height:60px; display:flex; align-items:center;">
+      <a href="index.html" style="text-decoration:none; display:flex; align-items:center; gap:10px;">
+        <span style="font-family:'Cormorant Garamond',Georgia,serif; font-size:20px; font-weight:900; color:#fff; letter-spacing:-0.02em;">TS</span>
+        <span style="font-family:'Neue Machina',sans-serif; font-size:12px; font-weight:500; color:rgba(255,255,255,0.5); letter-spacing:0.1em; text-transform:uppercase;">Tao Solomon</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Message -->
+  <div style="flex:1; display:flex; align-items:center; justify-content:center; padding:64px 32px;">
+    <div style="text-align:center; max-width:520px;">
+      <div style="display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:24px;">
+        <div style="width:32px; height:1px; background:#FF6233;"></div>
+        <span style="font-family:'Neue Machina',sans-serif; font-size:11px; font-weight:600; color:#FF6233; letter-spacing:0.18em; text-transform:uppercase;">Message received</span>
+        <div style="width:32px; height:1px; background:#FF6233;"></div>
+      </div>
+      <h1 style="font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(36px,6vw,64px); font-weight:900; color:#1B3C53; letter-spacing:-0.03em; line-height:1.05; margin:0 0 20px 0;">Thanks for reaching out.</h1>
+      <p style="font-family:'Montserrat',sans-serif; font-size:14px; color:#456882; line-height:1.78; margin:0 0 40px 0;">I'll be in touch soon.</p>
+      <a href="index.html" class="btn-primary">Back to portfolio</a>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node screenshot.mjs http://localhost:3000)",
+      "Read(//c/Users/taoso/AppData/Local/Temp/**)",
+      "Read(//c/Users/taoso/.cache/**)",
+      "Bash(npm list:*)",
+      "Bash(node -e \"require.resolve\\(''''puppeteer''''\\)\")",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(node -e \":*)",
+      "Bash(node screenshot.mjs http://localhost:3000 v1)",
+      "Bash(node screenshot.mjs http://localhost:3000 hero)",
+      "Bash(npm audit:*)"
+    ]
+  }
+}
